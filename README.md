@@ -1,12 +1,15 @@
 # GFL2 Exilium Bahasa Indonesia — Global
 
-Github Ini Berisikan Paket Bahasa Indonesia.
-Paket teks bahasa Indonesia untuk **GFL2 Global PC Windows**, snapshot 21 November 2026, build Steam `26075816`. Mod ini memakai slot bahasa **Thai/Thailand**.
+Paket teks bahasa Indonesia untuk **GFL2 Global PC Windows**, snapshot **22 Desember 2026**, katalog klien `30356` dan build Steam `26075816`. Mod ini memakai slot bahasa **Thai/Thailand**.
 
 > [!WARNING]
 > ❗ **Perhatian, Penggunaan Bahasa Indonesia Termasuk Modifikasi, Meski Aman Digunakan Tetapi Tetap Ada Resiko Terkena BAN**
 
 [**Unduh LangPackageTableThthData.bytes**](https://raw.githubusercontent.com/RaizeiID/GFL2-Bahasa-Indonesia-Global/main/LangPackageTableThthData.bytes)
+
+## Pembaruan 22 Desember 2026
+
+Pembaruan kumulatif ini mencakup revisi deskripsi dan mekanik Koleda serta Asteria, dan koreksi nama dalam Iliad, termasuk **Team Limonad** dan **Zucchero Squad**.
 
 ## Cara memasang
 
@@ -23,11 +26,14 @@ Paket teks bahasa Indonesia untuk **GFL2 Global PC Windows**, snapshot 21 Novemb
 
 Paket ini hanya berisi file teks utama. Label pilihan bahasa dan sebagian teks sistem dapat tetap memakai bahasa bawaan. Terjemahan mengikuti cakupan mod yang tersedia; bukan klaim seluruh konten sudah 100% Indonesia.
 
-Gunakan pada baseline Global yang cocok. Update game dapat mengganti mod; periksa paket terbaru sebelum memasang ulang. Baseline English paket ini mempunyai SHA256:
+Gunakan pada baseline Global yang cocok. Update game dapat mengganti mod; periksa paket terbaru sebelum memasang ulang. Cocokkan versi klien dan checksum berikut.
 
 ```text
-LangPackageTableEnusData.bytes
-B3ABBF8498158D0D970527C98A00DF68D388E9710F3161F30E2C0192E160D74C
+LangPackageTableThthData.bytes (paket Indonesia)
+4DA8DD7B07ACDCCA37138CDBF9EBDD0A9FA07E4EE07F11AE73F436B176BBF100
+
+LangPackageTableEnusData.bytes (baseline English Global)
+512ECE89418EF398950CC6B2C4D651D4E839505B4EAF76EF34A2C41A46A4AD04
 ```
 
 Untuk mengembalikan bahasa bawaan, tutup game lalu pulihkan file backup dari versi game yang sama.
