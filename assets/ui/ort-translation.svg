@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="130" viewBox="0 0 680 130" role="img">
+  <title>ORT Translation - OCR and Overlay</title>
+  <path d="M24 2H678V104L654 128H2V26Z" fill="#172c3b" stroke="#4a91bc" stroke-width="2"/>
+  <g stroke="#8bd5ff" stroke-width="4" fill="none">
+    <path d="M34 48V26H54M76 26H96V48M96 78V100H76M54 100H34V78"/>
+    <path d="M46 64H84" stroke-dasharray="6 4"/>
+  </g>
+  <text x="65" y="56" fill="#8bd5ff" font-size="20" text-anchor="middle" font-family="Arial">A</text>
+  <text x="65" y="86" fill="#8bd5ff" font-size="20" text-anchor="middle" font-family="Arial">ID</text>
+  <text x="116" y="56" fill="#ffffff" font-family="Arial,sans-serif" font-size="30" font-weight="bold">ORT TRANSLATION</text>
+  <text x="116" y="88" fill="#8bd5ff" font-family="Arial,sans-serif" font-size="18" letter-spacing="1.5">SCREEN CAPTURE - OCR - OVERLAY</text>
+</svg>

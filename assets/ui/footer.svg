@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img">
+  <title>Raizei Indonesian Localization Community</title>
+  <path d="M0 10H280L310 24H590L620 10H900" fill="none" stroke="#b82035" stroke-width="4"/>
+  <text x="450" y="80" text-anchor="middle" fill="#929ba7" font-family="Arial,sans-serif" font-size="44" font-weight="bold" font-style="italic" letter-spacing="10">RAIZEI</text>
+  <text x="450" y="112" text-anchor="middle" fill="#929ba7" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">INDONESIAN LOCALIZATION COMMUNITY</text>
+  <text x="450" y="140" text-anchor="middle" fill="#929ba7" font-family="Arial,sans-serif" font-size="14">From the community, for the community.</text>
+  <path d="M0 164Q225 146 450 164T900 164V180H0Z" fill="#b82035"/>
+  <path d="M0 173Q225 155 450 173T900 173V180H0Z" fill="#ffffff"/>
+</svg>

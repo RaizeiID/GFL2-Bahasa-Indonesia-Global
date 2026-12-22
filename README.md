@@ -13,10 +13,66 @@ Paket teks Bahasa Indonesia buatan komunitas untuk **Girls’ Frontline 2: Exili
 
 **Proyek lokalisasi komunitas tidak resmi.** Hak atas aset game tetap dimiliki oleh masing-masing pemegang hak.
 
-[Unduh](#unduh) · [Cara pasang](#cara-pasang) · [Pulihkan](#pulihkan-file-asli) · [Pembaruan](#pembaruan) · [Dukungan](#dukungan)
+[Metode](#pilih-metode-terjemahan) · [Preview](#preview-terjemahan) · [Unduh](#unduh) · [Cara pasang](#cara-pasang) · [Pulihkan](#pulihkan-file-asli) · [Pembaruan](#pembaruan) · [Dukungan](#dukungan)
 
 [![Discord Raizei Links](https://img.shields.io/badge/Discord-Raizei%20Links-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/v3fWj2baf)
 [![YouTube Raizei](https://img.shields.io/badge/YouTube-Raizei-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/Raizei)
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CLIENT-GLOBAL-3275B8?style=flat-square" alt="Global">
+  <img src="https://img.shields.io/badge/LANGUAGE-INDONESIA-B82035?style=flat-square" alt="Indonesia">
+  <img src="https://img.shields.io/badge/PLATFORM-WINDOWS-0078D4?style=flat-square" alt="Windows">
+  <img src="https://img.shields.io/badge/SLOT-THAI-64748B?style=flat-square" alt="Thai">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/RaizeiID/GFL2-Bahasa-Indonesia-Global?style=flat-square" alt="Stars">
+  <img src="https://img.shields.io/github/forks/RaizeiID/GFL2-Bahasa-Indonesia-Global?style=flat-square" alt="Forks">
+  <img src="https://img.shields.io/github/last-commit/RaizeiID/GFL2-Bahasa-Indonesia-Global/main?style=flat-square" alt="Last commit">
+</p>
+
+---
+
+## Pilih metode terjemahan
+
+<p align="center">
+  <a href="#unduh">
+    <img src="assets/ui/download.svg" width="520" alt="Download Bahasa Indonesia">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RaizeiID/Snipping_Box_Translation">
+    <img src="assets/ui/ort-translation.svg" width="520" alt="ORT Translation">
+  </a>
+</p>
+
+| Localization Patch | ORT Translation |
+| --- | --- |
+| Terjemahan langsung di dalam game | Terjemahan melalui OCR dan overlay |
+| Mengganti file paket bahasa | Tidak memerlukan penggantian file bahasa |
+| Khusus GFL2 Global PC | Dapat digunakan untuk berbagai game |
+| Mengikuti kompatibilitas versi game | Membaca teks yang terlihat di layar |
+
+ORT Translation merupakan alternatif bagi pengguna yang tidak ingin memodifikasi file bahasa game. Penggunaan aplikasi pihak ketiga tetap harus mempertimbangkan kebijakan game.
+
+[Pelajari ORT Translation](https://github.com/RaizeiID/Snipping_Box_Translation)
+
+---
+
+## Preview terjemahan
+
+Galeri dokumentasi hasil lokalisasi Bahasa Indonesia di dalam game.
+
+| Showcase | Status |
+| --- | --- |
+| Story & Dialogue | Screenshot menyusul |
+| Combat & Skill | Screenshot menyusul |
+| Character & Interface | Screenshot menyusul |
+| Animated Gameplay | GIF menyusul |
+
+---
 
 ## Unduh
 
@@ -61,7 +117,7 @@ LangPackageTableEnusData.bytes (baseline English Global)
    ```
 
 3. Salin `LangPackageTableThthData.bytes` yang asli ke folder cadangan di luar folder game.
-4. Cocokkan katalog klien, build, dan checksum unduhan dengan bagian [Unduh](#unduh). Salin paket Indonesia ke folder `Table`, pilih **Timpa/Replace**, dan pertahankan nama `LangPackageTableThthData.bytes`.
+4. Cocokkan katalog klien, build, dan checksum unduhan dengan bagian [Metode](#pilih-metode-terjemahan) · [Preview](#preview-terjemahan) · [Unduh](#unduh). Salin paket Indonesia ke folder `Table`, pilih **Timpa/Replace**, dan pertahankan nama `LangPackageTableThthData.bytes`.
 5. Buka game dengan **Thai/Thailand** tetap dipilih.
 
 ## Pulihkan file asli
@@ -87,3 +143,11 @@ Pembaruan kumulatif ini merevisi deskripsi dan mekanik **Koleda** dan **Asteria*
 [RaizeiID](https://github.com/RaizeiID) mengelola repositori paket komunitas ini. Nama game merujuk pada **Girls’ Frontline 2: Exilium**.
 
 Animasi bendera karya [BlenderTimer](https://blendertimer.com/flags-of-the-world) ([lisensi BT-M](https://blendertimer.com/licenses/bt-m)) · [Bendera versi statis](assets/branding/flag-indonesia-static.png).
+
+---
+
+<p align="center">
+  <a href="https://github.com/RaizeiID">
+    <img src="assets/ui/footer.svg" width="900" alt="Raizei Indonesian Localization Community">
+  </a>
+</p>
