@@ -18,6 +18,8 @@
 
 Paket teks Bahasa Indonesia buatan komunitas untuk **Girls’ Frontline 2: Exilium Global** di PC Windows. Paket ini menggunakan slot **Thai/Thailand**.
 
+**Proyek lokalisasi komunitas tidak resmi.** Hak atas aset game tetap dimiliki oleh masing-masing pemegang hak.
+
 [Unduh](#unduh) · [Cara pasang](#cara-pasang) · [Pulihkan](#pulihkan-file-asli) · [Pembaruan](#pembaruan) · [Dukungan](#dukungan)
 
 [![Discord Raizei Links](https://img.shields.io/badge/Discord-Raizei%20Links-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/v3fWj2baf)
