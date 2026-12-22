@@ -23,6 +23,7 @@ Paket teks Bahasa Indonesia buatan komunitas untuk **Girls’ Frontline 2: Exili
 [Unduh](#unduh) · [Cara pasang](#cara-pasang) · [Pulihkan](#pulihkan-file-asli) · [Pembaruan](#pembaruan) · [Dukungan](#dukungan)
 
 [![Discord Raizei Links](https://img.shields.io/badge/Discord-Raizei%20Links-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/v3fWj2baf)
+[![YouTube Raizei](https://img.shields.io/badge/YouTube-Raizei-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/Raizei)
 
 ## Unduh
 
