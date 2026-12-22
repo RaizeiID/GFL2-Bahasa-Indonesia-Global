@@ -1,12 +1,16 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/branding/banner-global-id-dark.png">
-  <img src="assets/branding/banner-global-id-light.png" alt="GFL2 Bahasa Indonesia Global, dengan aksen merah putih" width="1200">
-</picture>
-
-<p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 359px) and (prefers-color-scheme: dark)" srcset="assets/branding/banner-global-id-dark.png 2.3x">
+    <source media="(max-width: 359px)" srcset="assets/branding/banner-global-id-light.png 2.3x">
+    <source media="(max-width: 479px) and (prefers-color-scheme: dark)" srcset="assets/branding/banner-global-id-dark.png 1.55x">
+    <source media="(max-width: 479px)" srcset="assets/branding/banner-global-id-light.png 1.55x">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/banner-global-id-dark.png">
+    <img src="assets/branding/banner-global-id-light.png" alt="Emblem komunitas ID dan judul GFL2 Exilium Bahasa Indonesia Global" align="middle">
+  </picture>
+  &nbsp;
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/branding/flag-indonesia-static.png">
-    <img src="assets/branding/flag-indonesia-animated.gif" alt="Bendera Merah Putih berkibar" width="96">
+    <img src="assets/branding/flag-indonesia-animated.gif" alt="Bendera Merah Putih berkibar" width="76" align="middle">
   </picture>
 </p>
 
