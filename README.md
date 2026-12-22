@@ -1,32 +1,47 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/branding/banner-global-id-dark.png">
+  <img src="assets/branding/banner-global-id-light.png" alt="GFL2 Bahasa Indonesia Global, dengan aksen merah putih" width="1200">
+</picture>
+
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/branding/flag-indonesia-static.png">
+    <img src="assets/branding/flag-indonesia-animated.gif" alt="Bendera Merah Putih berkibar" width="96">
+  </picture>
+</p>
+
 # GFL2 Exilium Bahasa Indonesia — Global
 
-Paket teks bahasa Indonesia untuk **GFL2 Global PC Windows**, snapshot **22 Desember 2026**, katalog klien `30356` dan build Steam `26075816`. Mod ini memakai slot bahasa **Thai/Thailand**.
+Paket teks Bahasa Indonesia buatan komunitas untuk **Girls’ Frontline 2: Exilium Global** di PC Windows. Paket ini menggunakan slot **Thai/Thailand**.
+
+[Unduh](#unduh) · [Cara pasang](#cara-pasang) · [Pulihkan](#pulihkan-file-asli) · [Pembaruan](#pembaruan) · [Dukungan](#dukungan)
+
+[![Discord Raizei Links](https://img.shields.io/badge/Discord-Raizei%20Links-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/v3fWj2baf)
+
+## Unduh
 
 > [!WARNING]
-> ❗ **Perhatian, Penggunaan Bahasa Indonesia Termasuk Modifikasi, Meski Aman Digunakan Tetapi Tetap Ada Resiko Terkena BAN**
+> Paket ini memodifikasi file game. Penggunaan mod dapat berisiko terkena ban. Cadangkan file asli dari versi game yang sama sebelum memasang.
 
 [**Unduh LangPackageTableThthData.bytes**](https://raw.githubusercontent.com/RaizeiID/GFL2-Bahasa-Indonesia-Global/main/LangPackageTableThthData.bytes)
 
-## Pembaruan 22 Desember 2026
+| Kompatibilitas | Baseline paket |
+| --- | --- |
+| Client | Global · PC Windows |
+| Bahasa di pengaturan game | Thai/Thailand |
+| Katalog klien | `30356` |
+| Build Steam | `26075816` |
+| Snapshot | 22 Desember 2026 |
 
-Pembaruan kumulatif ini mencakup revisi deskripsi dan mekanik Koleda serta Asteria, dan koreksi nama dalam Iliad, termasuk **Team Limonad** dan **Zucchero Squad**.
+Paket mencakup file teks utama. Label pilihan bahasa dan sebagian teks sistem dapat tetap memakai bahasa bawaan. Terjemahan mengikuti cakupan mod pada snapshot di atas.
 
-## Cara memasang
+### Verifikasi SHA-256
 
-1. Pilih bahasa **Thai/Thailand** pada pengaturan game, selesaikan unduhan bahasa jika diminta, lalu tutup game dan launcher.
-2. Buka folder instalasi Global, lalu masuk ke:
+Jalankan perintah ini di PowerShell dari folder unduhan, lalu cocokkan hasilnya dengan checksum paket Indonesia.
 
-   ```text
-   GF2_Exilium_Data\LocalCache\Data\Table
-   ```
-
-3. Cadangkan file asli `LangPackageTableThthData.bytes` ke folder lain.
-4. Unduh file di atas, salin ke folder `Table`, lalu pilih **Timpa/Replace**. Pertahankan nama filenya.
-5. Jalankan game dengan bahasa **Thai/Thailand** untuk menampilkan terjemahan Indonesia.
-
-Paket ini hanya berisi file teks utama. Label pilihan bahasa dan sebagian teks sistem dapat tetap memakai bahasa bawaan. Terjemahan mengikuti cakupan mod yang tersedia; bukan klaim seluruh konten sudah 100% Indonesia.
-
-Gunakan pada baseline Global yang cocok. Update game dapat mengganti mod; periksa paket terbaru sebelum memasang ulang. Cocokkan versi klien dan checksum berikut.
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath 'LangPackageTableThthData.bytes'
+```
 
 ```text
 LangPackageTableThthData.bytes (paket Indonesia)
@@ -36,4 +51,39 @@ LangPackageTableEnusData.bytes (baseline English Global)
 512ECE89418EF398950CC6B2C4D651D4E839505B4EAF76EF34A2C41A46A4AD04
 ```
 
-Untuk mengembalikan bahasa bawaan, tutup game lalu pulihkan file backup dari versi game yang sama.
+## Cara pasang
+
+1. Pilih **Thai/Thailand** di pengaturan game. Jika game meminta unduhan bahasa, tunggu sampai selesai, lalu tutup game dan launcher.
+2. Dari folder instalasi game Global, buka folder berikut.
+
+   ```text
+   GF2_Exilium_Data\LocalCache\Data\Table
+   ```
+
+3. Salin `LangPackageTableThthData.bytes` yang asli ke folder cadangan di luar folder game.
+4. Cocokkan katalog klien, build, dan checksum unduhan dengan bagian [Unduh](#unduh). Salin paket Indonesia ke folder `Table`, pilih **Timpa/Replace**, dan pertahankan nama `LangPackageTableThthData.bytes`.
+5. Buka game dengan **Thai/Thailand** tetap dipilih.
+
+## Pulihkan file asli
+
+Tutup game dan launcher. Salin kembali cadangan `LangPackageTableThthData.bytes` dari versi game yang sama ke folder `Table`, lalu timpa file mod.
+
+Update game dapat mengganti file mod. Periksa kompatibilitas dan checksum paket sebelum memasang ulang.
+
+## Pembaruan
+
+### 22 Desember 2026
+
+Pembaruan kumulatif ini merevisi deskripsi dan mekanik **Koleda** dan **Asteria**, serta mengoreksi nama dalam Iliad, termasuk **Team Limonad** dan **Zucchero Squad**.
+
+## Dukungan
+
+[Laporkan masalah di GitHub Issues](https://github.com/RaizeiID/GFL2-Bahasa-Indonesia-Global/issues). Sertakan versi klien, build Steam, bahasa yang dipilih, lokasi teks di dalam game, dan tangkapan layar yang sudah menyembunyikan data akun atau informasi pribadi.
+
+[Discord Raizei Links](https://discord.gg/v3fWj2baf) · [YouTube Raizei](https://www.youtube.com/c/Raizei)
+
+## Kredit
+
+[RaizeiID](https://github.com/RaizeiID) mengelola repositori paket komunitas ini. Nama game merujuk pada **Girls’ Frontline 2: Exilium**.
+
+Animasi bendera karya [BlenderTimer](https://blendertimer.com/flags-of-the-world) ([lisensi BT-M](https://blendertimer.com/licenses/bt-m)) · [Bendera versi statis](assets/branding/flag-indonesia-static.png).
