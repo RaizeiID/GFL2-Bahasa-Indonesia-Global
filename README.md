@@ -4,13 +4,11 @@
     <source media="(max-width: 359px)" srcset="assets/branding/banner-global-id-light.png 2.3x">
     <source media="(max-width: 383px) and (prefers-color-scheme: dark)" srcset="assets/branding/banner-global-id-dark.png 2x">
     <source media="(max-width: 383px)" srcset="assets/branding/banner-global-id-light.png 2x">
-    <source media="(max-width: 519px) and (prefers-color-scheme: dark)" srcset="assets/branding/banner-global-id-dark.png 1.55x">
-    <source media="(max-width: 519px)" srcset="assets/branding/banner-global-id-light.png 1.55x">
+    <source media="(max-width: 519px) and (prefers-color-scheme: dark)" srcset="assets/branding/banner-global-id-dark.png 1.65x">
+    <source media="(max-width: 519px)" srcset="assets/branding/banner-global-id-light.png 1.65x">
     <source media="(prefers-color-scheme: dark)" srcset="assets/branding/banner-global-id-dark.png">
     <img src="assets/branding/banner-global-id-light.png" alt="Emblem komunitas ID dan judul GFL2 Exilium Bahasa Indonesia Global" align="middle">
-  </picture>
-  &nbsp;
-  <picture>
+  </picture>&nbsp;<picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/branding/flag-indonesia-static.png">
     <img src="assets/branding/flag-indonesia-animated.gif" alt="Bendera Merah Putih berkibar" width="76" align="middle">
   </picture>
