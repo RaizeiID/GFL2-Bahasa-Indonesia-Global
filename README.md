@@ -74,7 +74,7 @@ Update game dapat mengganti file mod. Periksa kompatibilitas dan checksum paket 
 
 ### Update Bahasa 2.0 - 30 Desember 2026
 
-Revisi dialog dan narasi, termasuk sapaan **Shikikan**, serta penyeragaman istilah dalam deskripsi misi. Paket ini memuat 174.708 entri yang berubah dibandingkan dengan paket Shadowless 23 Desember 2026.
+Revisi besar terjemahan cerita utama Chapter 1–19, Chiral Redundancy Part 2, prolog, tutorial, 24 bagian event, dan antarmuka. Paket ini memuat 174.708 entri yang berubah dibandingkan dengan paket Shadowless 23 Desember 2026.
 
 [Catatan rilis dan unduhan](https://github.com/RaizeiID/GFL2-Bahasa-Indonesia-Global/releases/tag/v2.0)
 
