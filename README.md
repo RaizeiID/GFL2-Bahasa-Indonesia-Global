@@ -23,7 +23,7 @@ Paket teks Bahasa Indonesia buatan komunitas untuk **Girls’ Frontline 2: Exili
 > [!WARNING]
 > Paket ini memodifikasi file game. Penggunaan mod dapat berisiko terkena ban. Cadangkan file asli dari versi game yang sama sebelum memasang.
 
-[**Unduh LangPackageTableThthData.bytes**](https://raw.githubusercontent.com/RaizeiID/GFL2-Bahasa-Indonesia-Global/main/LangPackageTableThthData.bytes)
+[**Unduh Update Bahasa 2.0 - LangPackageTableThthData.bytes**](https://github.com/RaizeiID/GFL2-Bahasa-Indonesia-Global/releases/download/v2.0/LangPackageTableThthData.bytes)
 
 | Kompatibilitas | Baseline paket |
 | --- | --- |
@@ -31,7 +31,7 @@ Paket teks Bahasa Indonesia buatan komunitas untuk **Girls’ Frontline 2: Exili
 | Bahasa di pengaturan game | Thai/Thailand |
 | Katalog klien | `30356` |
 | Build Steam | `26075816` |
-| Snapshot | 22 Desember 2026 |
+| Snapshot | 30 Desember 2026 |
 
 Paket mencakup file teks utama. Label pilihan bahasa dan sebagian teks sistem dapat tetap memakai bahasa bawaan. Terjemahan mengikuti cakupan mod pada snapshot di atas.
 
@@ -45,7 +45,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath 'LangPackageTableThthData.bytes'
 
 ```text
 LangPackageTableThthData.bytes (paket Indonesia)
-4DA8DD7B07ACDCCA37138CDBF9EBDD0A9FA07E4EE07F11AE73F436B176BBF100
+9E2DD2D98E3CEF87765D0FF7B188C7113883178C6324384819296BCF92F7B88E
 
 LangPackageTableEnusData.bytes (baseline English Global)
 512ECE89418EF398950CC6B2C4D651D4E839505B4EAF76EF34A2C41A46A4AD04
@@ -71,6 +71,12 @@ Tutup game dan launcher. Salin kembali cadangan `LangPackageTableThthData.bytes`
 Update game dapat mengganti file mod. Periksa kompatibilitas dan checksum paket sebelum memasang ulang.
 
 ## Pembaruan
+
+### Update Bahasa 2.0 - 30 Desember 2026
+
+Revisi dialog dan narasi, termasuk sapaan **Shikikan**, serta penyeragaman istilah dalam deskripsi misi. Paket ini memuat 174.708 entri yang berubah dibandingkan dengan paket Shadowless 23 Desember 2026.
+
+[Catatan rilis dan unduhan](https://github.com/RaizeiID/GFL2-Bahasa-Indonesia-Global/releases/tag/v2.0)
 
 ### 22 Desember 2026
 
