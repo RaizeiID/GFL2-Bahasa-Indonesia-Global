@@ -23,15 +23,15 @@ Paket teks Bahasa Indonesia buatan komunitas untuk **Girls’ Frontline 2: Exili
 > [!WARNING]
 > Paket ini memodifikasi file game. Penggunaan mod dapat berisiko terkena ban. Cadangkan file asli dari versi game yang sama sebelum memasang.
 
-[**Unduh Update Bahasa 2.0 - LangPackageTableThthData.bytes**](https://github.com/RaizeiID/GFL2-Bahasa-Indonesia-Global/releases/download/v2.0/LangPackageTableThthData.bytes)
+[**Unduh 2.1 Unbound Peacebringer - Cecilia - LangPackageTableThthData.bytes**](https://github.com/RaizeiID/GFL2-Bahasa-Indonesia-Global/releases/download/v2.1/LangPackageTableThthData.bytes)
 
 | Kompatibilitas | Baseline paket |
 | --- | --- |
 | Client | Global · PC Windows |
 | Bahasa di pengaturan game | Thai/Thailand |
-| Katalog klien | `30356` |
+| Katalog klien | `31046` |
 | Build Steam | `26075816` |
-| Snapshot | 30 Desember 2026 |
+| Snapshot | 31 Desember 2026 |
 
 Paket mencakup file teks utama. Label pilihan bahasa dan sebagian teks sistem dapat tetap memakai bahasa bawaan. Terjemahan mengikuti cakupan mod pada snapshot di atas.
 
@@ -45,10 +45,10 @@ Get-FileHash -Algorithm SHA256 -LiteralPath 'LangPackageTableThthData.bytes'
 
 ```text
 LangPackageTableThthData.bytes (paket Indonesia)
-9E2DD2D98E3CEF87765D0FF7B188C7113883178C6324384819296BCF92F7B88E
+E5D36229BAD8F3AC1B293B0673936E55811108BAE9D90085111DCC9E4AC0F055
 
 LangPackageTableEnusData.bytes (baseline English Global)
-512ECE89418EF398950CC6B2C4D651D4E839505B4EAF76EF34A2C41A46A4AD04
+807D601377AA40C0AF05029C5FC80E7CA37E13EEFF0A9C2E855307D9BA93F228
 ```
 
 ## Cara pasang
@@ -71,6 +71,12 @@ Tutup game dan launcher. Salin kembali cadangan `LangPackageTableThthData.bytes`
 Update game dapat mengganti file mod. Periksa kompatibilitas dan checksum paket sebelum memasang ulang.
 
 ## Pembaruan
+
+### 2.1 **Unbound Peacebringer** - Cecilia
+
+31 Desember 2026 · Pembaruan terjemahan konten Cecilia untuk katalog Global `31046`.
+
+[Catatan rilis dan unduhan](https://github.com/RaizeiID/GFL2-Bahasa-Indonesia-Global/releases/tag/v2.1)
 
 ### Update Bahasa 2.0 - 30 Desember 2026
 
